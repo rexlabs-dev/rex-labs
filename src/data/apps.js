@@ -40,12 +40,12 @@ window.REX_APPS = [
     sha256: "8d4f04af51f72c3bbf8cda2e1d38d600a9e419a23dd2e1bc4b63a5d2ecbfea34",
     featured: true,
     screenshots: [
-      { src: "assets/apps/screens/glassy-test.jpg", alt: "Halaman utama GLASSY Keyboard rc18 dengan langkah pengaturan, kolom uji ketik, dan menu bawah" },
+      { src: "assets/apps/screens/glassy-test.jpg", alt: "Halaman utama GLASSY Keyboard rc20 dengan langkah pengaturan, kolom uji ketik, dan menu bawah" },
       { src: "assets/apps/screens/glassy-sound.jpg", alt: "Halaman suara ketik dengan pengatur volume dan lima suara bawaan" },
-      { src: "assets/apps/screens/glassy-look.jpg", alt: "Halaman tampilan dengan pratinjau keyboard, latar foto, kaca bening, dan font" },
+      { src: "assets/apps/screens/glassy-look.jpg", alt: "Halaman tampilan dengan pratinjau keyboard, pilihan warna, dan bentuk tombol" },
       { src: "assets/apps/screens/glassy-welcome.jpg", alt: "Animasi pembuka: ikon aplikasi lalu teks WELCOME to GLASSY KEYBOARD" },
     ],
-    screenshotNote: "Tiga tangkapan layar pertama dari HP asli (Oppo A38, Android 15) dengan versi rc18. Mulai rc20 tampilan aplikasi dibuat lebih sederhana (tanpa efek kaca), jadi gambar ini belum sama persis dengan versi terbaru. Animasi pembuka dari emulator versi awal.",
+    screenshotNote: "Tangkapan layar dari HP asli (Oppo A38, Android 15) dengan versi rc20.",
     features: [
       "Bekerja offline. Tidak meminta izin internet sama sekali.",
       "Tidak merekam ketikan dan tidak mengirim teks yang kamu ketik.",
